@@ -1,235 +1,362 @@
-# 📚 Language Style Guide
+# 📚 Language Style Guide (v2)
 
-This guide is for everyone contributing to this book. It explains the tone, structure, and how we teach Indonesian — simple, practical, and casual.
-
-Our goal:
-
-> Teach people how to **start speaking Indonesian fast** — enough to make friends, travel, ask for help, and chat with locals. No grammar lectures. No fancy forms. Just real usable Indonesian that sticks.
+This guide is for everyone contributing to this book. It explains the tone, structure, and how we teach Indonesian — simple, practical, casual, and **safe to use on a real trip**.
 
 ---
 
-## 🇨🇭 Indonesian Core Language Style
+## 🎯 Who This Book Is For
 
-All other language versions must follow this as the **base style**.
+Our reader is a **visitor or future friend**: someone who wants to travel in Indonesia, stay safe, get help when something goes wrong, and have friendly everyday conversations with locals.
 
----
+> **Our promise:** after 40 days, you can *get around, ask for help, and make friends* in Indonesian. You'll be understood, and you'll follow a lot of what people say when they speak slowly and simply.
 
-## ✅ Key Rules & Style
+> **Not our promise:** exam-ready Indonesian, formal writing, "fluent", or "like a native". Never use those words in the book, on the cover, or in marketing.
 
-### 🗣 Use Casual Everyday Indonesian
+**When you must choose, prioritize in this order:**
 
-Use how people talk, not how schoolbooks or news anchors speak. Avoid regional slang like "gue" or "lo" — stick to standard, casual Indonesian like "aku" and "kamu".
-
-**✅ Use this (casual spoken):**
-
-1. Kamu mau makan?
-2. Aku gak tahu.
-3. Dia pergi ke pasar.
-4. Kamu tinggal di mana?
-5. Aku suka kopi.
-6. Mereka datang tadi.
-7. Saya udah makan.
-8. Ini punya kamu?
-9. Kita nonton film yuk.
-10. Aku baru bangun tidur.
-
-**❌ Avoid this (formal or slang):**
-
-1. Apakah Anda ingin makan?
-2. Saya tidak mengetahui hal tersebut.
-3. Beliau telah menuju ke pasar.
-4. Tuan tinggal di mana?
-5. Saya sangat menyukai kopi.
-6. Mereka sudah tiba sebelumnya.
-7. Sudahkah Anda makan?
-8. Apakah ini milik Anda?
-9. Mari kita menonton film bersama-sama.
-10. Saya baru saja terbangun dari tidur.
+1. 🆘 **Safety & emergencies** — the reader can ask for help.
+2. 🧭 **Survival** — move, eat, pay, sleep, understand signs.
+3. 🤝 **Friendly conversation** — small talk, stories, invitations.
+4. 🎓 **Grammar** — only what 1–3 need.
 
 ---
 
-### 💬 Keep Everything Simple
+## 🥇 The Golden Rule: Practical Over Proper — but Never Rude
 
-Short, clean sentences are better than long ones. No complex clauses or rare idioms.
+Textbook Indonesian is stiff. Real Indonesian is short, lazy, and compressed. We teach the **spoken** form first and the "proper" form only as a note.
+
+But a visitor talks to *everyone*: taxi drivers, hotel staff, police, doctors, older strangers, and friends. So we teach **gears**, not just one style.
+
+### ⚙️ The Four Gears
+
+| Gear | Use it with | Example | Learner should… |
+|------|-------------|---------|-----------------|
+| **1 · Polite-spoken** | strangers, staff, officials, elders | *Saya belum makan, Pak.* | **Say it** (this is the safe default) |
+| **2 · Friendly** | friends, peers, younger people | *Aku belum makan.* | **Say it** once they know the person |
+| **3 · Street** | close friends, big-city slang | *Gue belum makan, bro.* | **Understand only** (Day 36) |
+| **0 · Written / official** | signs, forms, ads, news | *Dilarang merokok.* | **Recognize only** (Day 28) |
+
+**Rules for contributors:**
+
+- Every dialogue is tagged with **who is talking to whom** and the gear (e.g. `Tourist ↔ Shopkeeper — Gear 1`).
+- Inside one speaker's lines, keep the gear consistent. (`Saya` + `udah` is fine and very common; `gue` + `saya tidak mengerti` is not.)
+- Gear 1 is **not** "stiff". `Saya tidak tahu` and `Saya sudah makan` are normal, natural, and safe. What we avoid is *bureaucratic* Indonesian (`hal tersebut`, `menuju`, `telah`, `sudahkah`).
+
+### 🔁 Same Meaning, Three Levels
+
+| Friendly (Gear 2) | Polite (Gear 1) | Too stiff — avoid |
+|-------------------|-----------------|-------------------|
+| Pengen makan. | Saya mau makan. | Saya berkeinginan untuk makan. |
+| Udah makan. | Saya sudah makan. | Saya telah menyantap makanan. |
+| Aku gak ngerti. | Saya tidak mengerti. | Saya tidak memahami hal tersebut. |
+| Gimana caranya? | Bagaimana caranya? | Bagaimana cara melakukannya? |
+| Mau pergi? | Mau pergi, Pak? | Apakah Anda berkenan untuk pergi? |
+| Lapar banget. | Saya lapar sekali. | Saya merasa sangat lapar saat ini. |
+| Gak tahu. | Saya tidak tahu. | Saya tidak mengetahui jawabannya. |
+| Lagi ngapain? | Lagi apa, Bu? | Apa yang sedang Anda lakukan saat ini? |
+| Aku mau ke pasar. | Saya mau ke pasar. | Saya akan menuju ke pasar. |
+| Ini punya kamu? | Ini punya Bapak? | Apakah ini milik Anda? |
+
+> 🧠 **Rule of thumb:** if it sounds like a news anchor or an exam, cut it down. If a native would say it to a friend *or* politely to a stranger, teach it.
+
+---
+
+## 🔗 How Compression Works
+
+Drop what natives drop, and swap in the everyday word.
+
+- **Drop pronouns when the subject is obvious** → `Mau pergi?`
+  - Teach the full sentence first (`Kamu mau pergi?`), then show the short one as "what you'll hear". From Day 10 on, dialogues may use short forms freely.
+- **Drop `adalah`** → `Dia guru.` (not `Dia adalah guru.`)
+- **Drop `yang`, `sedang`, `sudah` only if the meaning survives.** Never drop `tidak`, `belum`, or `sudah` when it flips the meaning (`Udah makan?` ≠ `Makan?`).
+- **Compress clauses into topic–comment, sparingly** → `Kopi, aku suka.`
+- **Speak root verbs.** `makan`, `beli`, `lihat`, `tulis`, `baca`. Show `me-`, `ber-`, `di-` forms as *recognition only* (signs, menus) from Day 28, and in "you'll also see" notes before that.
+
+| Spoken (teach) | Textbook (gloss only) | Meaning |
+|----------------|-----------------------|---------|
+| pengen         | ingin                 | want |
+| udah           | sudah                 | already |
+| gak            | tidak                 | no / not |
+| gimana         | bagaimana             | how |
+| banget         | sangat                | very |
+| bikin          | membuat               | make / do |
+| ngapain        | melakukan apa         | doing what / why bother |
+| gak usah       | tidak perlu           | no need |
+| kayak          | seperti               | like / similar |
+| dapet          | dapat                 | get |
+| makasih        | terima kasih          | thanks |
+| aja            | saja                  | just / only |
+| bilang         | mengatakan            | say / tell |
+
+---
+
+## ✍️ Spelling & Gloss Convention
+
+Write spoken forms in **normal, readable letters**. Put the textbook equivalent in parentheses **only when it helps**:
+
+- `Pengen makan (ingin makan).`
+- `Udah makan? (sudah makan?)`
+
+**Do not respell phonetically** (no `pengén`, `nggakkk`). Pronunciation notes may use a light guide ("c = *ch* in *cheese*"), but the lesson text stays clean.
+
+### 📒 Approved Spelling Lexicon
+
+One spelling per word, across all 40 chapters and all editions. Add new words here before using them.
+
+`gak` · `udah` · `aja` · `banget` · `pengen` · `gimana` · `kenapa` · `dateng` · `dapet` · `ngerti` · `bikin` · `kasih` · `bilang` · `makasih` · `kayak` · `lagi` · `nih` · `tuh` · `dong` · `sih` · `kok` · `deh` · `kan` · `yuk` · `ayo` · `tahu` · `gak usah`
+
+> `nggak` / `enggak` / `ga` may appear only in "you'll also see" notes.
+
+---
+
+## 👤 Pronouns & Address Terms
+
+Indonesian politeness lives in **pronouns and address terms**, not in verb endings. For visitors, address terms matter more than any single pronoun.
+
+### Talking *about yourself*
+
+| | Say | Notes |
+|---|-----|-------|
+| Everyone, safe default | **saya** | Works almost anywhere |
+| Friends, peers | **aku** | Warm, friendly |
+| Close friends, big city | **gue** (`gua`) | Understand only |
+
+### Talking *to someone* ("you")
+
+| Situation | Use | Example |
+|-----------|-----|---------|
+| Strangers, staff, elders, officials | **Pak** / **Bu** (+ name if you know it) | *Terima kasih, Bu.* |
+| Younger adults, service staff (very common; regional and age-dependent) | **Mas** / **Mbak** / **Kak** | *Mbak, minta air.* |
+| Friends, peers, younger people | **kamu** (or their name) | *Kamu mau ke mana?* |
+| Close friends, big city | **lo** (`lu`) | Understand only |
+| Writing, forms, ads, announcements | **Anda** | Recognize; rarely say it |
+
+**Rules:**
+
+- 🚫 Do **not** teach `Anda` as "the polite *you* for strangers". In speech it often sounds distant, and learners overuse it. Teach `Pak/Bu` (and `Mas/Mbak/Kak` as "you'll hear this") instead.
+- Teach `Pak/Bu` in **Day 2–3** and use them in dialogues from then on.
+- Isolated example sentences (no scene) may use `saya` + `kamu` for simplicity. **Dialogues must use the right address for the scene.**
+- If unsure, tell the learner: *"Pak/Bu is the safe choice. If you get it wrong, nobody minds."*
+- Have a native reviewer confirm `Mas/Mbak/Kak` guidance (it varies by region and age).
+
+---
+
+## 🧩 Word Order: Relax, but Keep Three Habits
+
+Natives forgive many grammar mistakes, and our tone should too. But Indonesian has no case endings, so a few order habits do real work:
+
+1. **S – V – O.** *Aku lihat dia* (I saw him) ≠ *Dia lihat aku* (He saw me).
+2. **Noun first, description after.** *buku baru* (new book), *rumah saya* (my house), *nasi goreng pedas* (spicy fried rice).
+3. **Number + counter + noun.** *dua orang teman*, *tiga ekor kucing*.
+
+**Flexible (teach as "you'll hear both"):** time words (*Besok aku pergi / Aku pergi besok*), topic-first (*Kopi, aku suka*), question words (*Kamu mau apa?*).
+
+> ❌ Never write "word order doesn't matter". Habit #2 is the single most common slip for readers whose language puts description *before* the noun (Japanese, Korean).
+
+---
+
+## 💬 Keep It Simple & Short
+
+One sentence = one idea. Default to **S–V–O**. No complex clauses or rare idioms.
 
 **✅ Use this:**
 
 1. Saya suka nasi.
 2. Kita pergi besok.
-3. Ini teman saya.
-4. Dia tidur sekarang.
-5. Saya ambil buku.
-6. Kamu duduk di sana.
-7. Mereka main bola.
-8. Aku lihat kucing.
-9. Kita belajar bareng.
-10. Saya baca buku.
+3. Dia kerja di toko.
+4. Kamu pergi sekarang?
+5. Mereka beli kue.
 
 **❌ Avoid this:**
 
 1. Saya sangat menggemari hidangan nasi yang dibuat oleh ibu saya.
 2. Kami akan berangkat menuju destinasi tersebut pada esok hari.
-3. Ini adalah seorang individu yang saya anggap sebagai teman dekat.
-4. Dia sedang berada dalam kondisi tidur yang dalam saat ini.
-5. Saya mengambil buku milik saya yang berada di atas rak tinggi.
-6. Anda dapat duduk di kursi yang berada di sebelah kanan.
-7. Mereka sedang memainkan permainan bola di lapangan sepak bola.
-8. Aku sedang melihat seekor kucing lucu yang berada di jendela.
-9. Kami akan mempelajari materi ini bersama-sama sebagai kelompok.
-10. Saya sedang membaca buku novel karya penulis terkenal.
+3. Karena dia sudah lulus dan sedang mencari pekerjaan, akhirnya dia bekerja di sebuah toko kecil.
+4. Nasi dimakan oleh saya. *(passive as default)*
+5. Film yang dia lihat sangat bagus. *(relative clause)*
+
+**Allowed exceptions (by day):**
+
+- `yang + word` as a **chunk** (*yang ini, yang pedas, yang murah*) from Day 15. Full relative clauses are out of scope.
+- Connectors (*karena, tapi, jadi, kalau*) from Day 26.
+- Passive only as **recognition** on signs (*dilarang, dibuka, ditutup*), Day 28.
 
 ---
 
-### 🔿 Short, Clear Sentences
+## 💡 Teach by Example — and Name the Pattern in One Line
 
-One sentence = one idea. No need to link too many parts together.
+No grammar lectures. But learners notice patterns faster when you point at them. After the examples, add **one** pattern line:
 
-**✅ Use this:**
+```md
+> 🧩 **Pattern:** `mau + verb` = want to do something → *mau makan* (want to eat)
+```
 
-1. Dia kerja di toko.
-2. Saya belajar bahasa.
-3. Kamu pergi sekarang?
-4. Aku lihat dia tadi.
-5. Kita makan siang.
-6. Mereka tinggal di sini.
-7. Ini tempat duduk saya.
-8. Kamu suka es krim?
-9. Dia punya motor.
-10. Aku capek hari ini.
-
-**❌ Avoid this:**
-
-1. Karena dia sudah lulus dan sedang mencari pekerjaan, akhirnya dia bekerja di sebuah toko kecil dekat rumahnya.
-2. Saya memutuskan untuk mulai belajar bahasa karena saya ingin bisa berbicara dengan teman-teman dari Indonesia.
-3. Apakah kamu akan pergi sekarang atau nanti setelah kita selesai makan dan beristirahat sebentar?
-4. Aku melihat dia tadi pagi saat aku sedang menuju ke pasar untuk membeli bahan makanan.
-5. Kita akan makan siang bersama setelah pertemuan selesai dan semua orang sudah hadir.
-6. Mereka memutuskan untuk tinggal di sini karena tempatnya nyaman dan dekat dengan kantor.
-7. Ini adalah tempat duduk saya yang sudah saya pesan sebelumnya melalui aplikasi.
-8. Apakah kamu suka makan es krim pada musim panas atau musim dingin?
-9. Dia memiliki sepeda motor yang sangat cepat dan sering digunakan untuk bepergian jauh.
-10. Aku merasa sangat capek hari ini karena banyak pekerjaan dan kurang tidur.
+Rules: one line, plain words, no jargon (no "transitive", "morphology", "particle" without an example).
 
 ---
 
-### 😊 Friendly Tone Only
+## 😊 Friendly Tone Only
 
-Be warm, encouraging, and positive. Like a helpful friend.
+Be warm, encouraging, and positive, like a helpful friend. This applies to the **prose in each edition's own language**.
 
-**✅ Use this:**
+Useful Indonesian classroom chunks (teach them as vocabulary): *Coba lagi!* · *Bagus!* · *Pelan-pelan aja.* · *Ulangi ya.* · *Gak apa-apa.*
 
-1. Jangan khawatir, ini gampang!
-2. Yuk belajar bareng!
-3. Coba pakai kalimat ini ya.
-4. Kamu pasti bisa!
-5. Pelan-pelan aja, gak apa-apa.
-6. Ulangi aja dulu, nanti lancar kok.
-7. Bagus! Sekarang coba yang ini.
-8. Ayo lanjut ke contoh berikutnya!
-9. Wah, kamu cepat belajar!
-10. Kalau bingung, tanya aja ya!
-
-**❌ Avoid this:**
-
-1. Perhatikan dengan seksama agar Anda tidak melakukan kesalahan.
-2. Kesalahan umum yang sering dilakukan oleh pemula adalah...
-3. Jangan sampai Anda lupa menggunakan struktur kalimat yang benar.
-4. Pastikan Anda memahami teori sebelum mencoba latihan.
-5. Pembelajaran ini memerlukan konsentrasi tinggi dan ketekunan.
-6. Anda akan diuji setelah menyelesaikan bagian ini.
-7. Perlu dicatat bahwa kalimat ini tidak sesuai dengan kaidah baku.
-8. Diharapkan Anda dapat melafalkan dengan tepat.
-9. Lanjutkan ke tahap berikut hanya setelah memahami teori dasar.
-10. Anda sebaiknya membaca ulang seluruh bagian sebelum melanjutkan.
+**❌ Avoid:** exam language ("You will be tested"), blame ("Common mistakes beginners make…"), pressure ("Make sure you understand the theory before moving on").
 
 ---
 
-### 💡 Teach by Example, Not by Theory
+## 🆘 Survival-First Content Rules
 
-Show how Indonesian is used. Don't explain abstract rules.
-
-**✅ Use this:**
-
-1. Saya makan nasi. (I eat rice)
-2. Kamu minum air. (You drink water)
-3. Dia tidur di kamar. (He sleeps in the room)
-4. Aku suka es teh. (I like iced tea)
-5. Kita duduk di sini. (We sit here)
-6. Mereka baca buku. (They read a book)
-7. Kamu ambil tas? (Did you take the bag?)
-8. Dia pergi sekarang. (He is leaving now)
-9. Aku tanya dia. (I asked her)
-10. Kita jalan kaki. (We walk)
-
-**❌ Avoid this:**
-
-1. The verb typically appears after the subject, unless in passive voice or for emphasis.
-2. Indonesian uses active and passive voice depending on the context.
-3. You must distinguish between transitive and intransitive verbs.
-4. Pronouns can be dropped if the subject is understood.
-5. The particle "pun" is often used for emphasis.
-6. In imperative sentences, the verb comes first.
-7. Prepositions in Indonesian follow the noun.
-8. Sentences in passive form require object–verb–subject.
-9. Relative clauses use "yang" as a connector.
-10. Prefixes and suffixes alter meaning based on morphology.
+1. **SOS line.** From Day 6 on, add one 🆘 line whenever the topic gives a survival phrase (*Saya tersesat.*, *Saya alergi kacang.*, *Tolong panggil ambulans.*). They always use **Gear 1**. They are collected on the pocket **SOS Card** and drilled on Day 38.
+2. **Culture tip is required** on every lesson (1–3 lines), tied to the day's language. Starter topics, to be verified with native reviewers: right hand for giving/receiving and eating, shoes off at homes and mosques, modest dress at religious sites, asking before photographing people, pointing politely, bargaining only where it's normal, *basa-basi* questions ("Mau ke mana?") as greetings, *jam karet* and prayer times, and indirect refusals (*nanti ya*).
+3. **Sensitive topics** (religion, politics, ethnicity): teach respectful phrases, not opinions.
+4. **Swear words and strong slang:** only in Day 36, clearly flagged **"you'll hear it — don't say it"**.
+5. **Facts that change** (emergency numbers, payment apps, prices, visa rules): verify before every print run and add a "checked on" date.
 
 ---
-
-### 📏 One Grammar Rule Only: SVO
-
-Subject – Verb – Object. That’s all we teach. All examples must follow this structure.
-
-**✅ Use this:**
-
-1. Saya makan nasi.
-2. Kamu baca buku.
-3. Dia lihat film.
-4. Kita ambil foto.
-5. Mereka beli kue.
-6. Aku tulis surat.
-7. Kamu nyanyi lagu.
-8. Saya pakai jaket.
-9. Dia bawa tas.
-10. Kita masak mie.
-
-**❌ Avoid this:**
-
-1. Nasi dimakan oleh saya. (Passive)
-2. Karena lapar, saya makan. (Complex clause)
-3. Surat itu ditulis oleh dia.
-4. Mie sedang dimasak oleh ibu.
-5. Setelah mandi, dia langsung pergi.
-6. Film yang dia lihat sangat bagus.
-7. Buku itu dibaca oleh mereka kemarin.
-8. Tas yang dia bawa sangat besar.
-9. Ketika hujan turun, mereka masuk rumah.
-10. Makanan ini dimasak dengan cinta.
 
 ## 📖 Lesson Content Requirements
 
-This document outlines the **daily lesson structure and content standards** for all contributors. Every daily lesson (`0.md` to `40.md`) must follow this structure to ensure consistency, clarity, and effective learning.
+### Standard day (Days 1–7, 9–15, 17–23, 25–31, 33–37)
 
-✅ Daily Lesson Must Include:
+Target time: **40–60 minutes**. If a draft takes longer, trim examples before trimming dialogue or practice.
 
-### 1. 📌 Clear Focus for the Day  
-Start each lesson with a brief title and clear focus (e.g. "Jobs & Hobbies", "Personal Pronouns").
+1. **📌 Focus + "Today you'll be able to…"** — title and 1–2 can-do lines (match `CURRICULUM.md`).
+2. **🔁 Warm-up recall (Day 3+)** — 3–5 quick items from Day −1, Day −3, and Day −7. Learners cover the answers and say them out loud.
+3. **🔑 Key vocabulary** — table, **10–20 rows** (aim for 12–18). Optional **🎁 Free words**: cognates like *hotel, taksi, bank, kopi* (don't count toward the 10–20).
 
-### 2. 🔑 Key Vocabulary  
-List the **main vocabulary** used in the lesson. Use a table if possible:
+   | Indonesian | Meaning | Notes |
+   |------------|---------|-------|
+   | makan      | to eat  | verb  |
 
-| Indonesian | Meaning  | Notes     |
-|------------|----------|-----------|
-| makan      | to eat   | verb      |
-| saya       | I        | pronoun   |
-| buku       | book     | noun      |
+4. **🧠 Core examples — at least 20 sentences.** Default SVO, practical spoken forms, built from today's words plus earlier days. Each example has the Indonesian sentence, a natural translation on the same line, and word-by-word gloss bullets.
+   - **Days 1–10:** gloss **every** word.
+   - **Day 11 onward:** gloss only **new or tricky** words (mark `(new)`), since earlier words are in the vocab tables. Always gloss particles and compressed forms.
 
-> Minimum: **10–20 words or phrases**
+   ```md
+   1. Saya mau makan. *(I want to eat)*
+      - saya = I
+      - mau = want
+      - makan = eat
+   ```
+5. **🧩 Pattern line** — one, as above.
+6. **🔈 Sound Spot** — 1–3 lines on one tricky sound or spelling (see `CURRICULUM.md` for the rotation). Light phonetic hints only, no IPA essays. **Audio is required** (see below).
+7. **🗣️ Dialogue** — 2–8 lines in a real situation, with the **speaker tag and gear**. Learners read it silently, listen, then **say it out loud** (shadowing).
+8. **🙋 Your turn** — 2–3 prompts to say or write something **about the learner's own life** ("Say where you're from", "Order your favorite drink").
+9. **🚀 Practice** — **5–8 prompts**: 3–5 on today's language, 2–3 recycling earlier days.
+10. **✅ Answer key** — same spoken style as the lesson.
+11. **🆘 SOS line** — when relevant (Day 6+).
+12. **🎌 Culture tip** — required.
+13. **🔗 Footer** — one encouraging line and a working link: `🔜 Next: Day 13 — Getting Around`.
 
-### 3. 🧠 Core Sentence Examples  
-Provide **at least 20 simple sentences** using today's vocab and previous lessons. All examples must use **SVO (Subject–Verb–Object)** structure.
+### 🎯 Mission days (Days 8, 16, 24, 32)
 
-```md
-1. Saya makan nasi.  
-2. Kamu baca buku.  
-3. Dia minum air.  
+No new-vocabulary minimum. Each mission has:
+
+- 3 short role-play scenarios built from the previous 7 days (with gear tags),
+- **20+ mixed-review sentences** (all words recycled),
+- a **self-check** ("I can… ✅") list,
+- a **speed round**: say yesterday's dialogue faster, without looking.
+
+### 🏁 Special days
+
+- **Day 0** — introduction: no vocab minimum; follows `0.md`.
+- **Day 38** — SOS Drill: rapid-fire emergency and survival phrases.
+- **Day 39** — Final Review: full-trip role-play.
+- **Day 40** — Capstone: one long conversation + "what to do next".
+
+### 🔊 Audio
+
+Every dialogue and every vocabulary table has audio (QR or link). This is a speaking book: text-only pronunciation guidance is not enough, especially in the Japanese and Korean editions.
+
+---
+
+## 🌍 Edition Localization Rules
+
+Locale codes: **`en-US`**, **`ja-JP`**, **`ko-KR`** (use these, not `jp-jp`). More editions will follow.
+
+- **The Indonesian is identical across editions.** Only the explanation changes.
+- **Explain in the edition's own language.** Natural prose, not translationese. Each edition needs a **native editor** for that language.
+- **Same curriculum, same rubric.** Every edition's `N.md` has the same focus, tables, 20+ examples, dialogue, practice, answer key, and next link.
+- **Add a 🔍 Lens box** (max 4 lines) where the learner's own language causes a predictable trap. Starter list:
+
+| Edition | Free wins | Watch out for |
+|---------|-----------|---------------|
+| **English** | cognates (*telepon, komputer*); no articles, plurals, or tense | address terms (`Pak/Bu`, not `Anda`); sounds: trilled *r*, glottal stop |
+| **Japanese** | counters (人/匹/個 ≈ *orang/ekor/buah*); English-origin loanwords | order: Indonesian puts the **noun first** (*buku baru* vs 新しい本); don't drop the subject everywhere; no *desu/masu*: politeness is in address terms; avoid inserting vowels into clusters (*bungkus*) |
+| **Korean** | counters (명/마리/개); familiarity with speech levels (존댓말) | same noun-first flip; vowel insertion in clusters (*bungkus*); watch *s*, *r*, *l*; check b/p, d/t, g/k |
+
+- **Pronunciation helpers:** kana/hangul hints are allowed but flagged as approximate. Never teach clusters or final consonants with kana alone. Always pair with audio.
+- **Cultural comparisons** ("Pak/Bu is like…") must be adapted and checked by a native editor, not translated word for word.
+- **Adding a new language?** Fill in a one-page Lens sheet first: word order, modifier order, articles/plural/tense, counters, honorifics, phonology gaps (r/l, clusters, final stops), loanword overlap, script.
+
+---
+
+## 🎨 Formatting Conventions
+
+- **File names:** `0.md`, `1.md`, … `40.md` (no zero-padding).
+- **Title:** first line is `# Day N — Focus`, matching `CURRICULUM.md`.
+- **Headings:** `#` title, `##` sections, `###` sub-sections.
+- **Vocabulary tables:** `Indonesian | Meaning | Notes`.
+- **Emoji:** label sections (📌 🔁 🔑 🧠 🧩 🔈 🗣️ 🙋 🚀 ✅ 🆘 🎌), keep them purposeful.
+- **Status badges** (`✅ Completed` / `⏳ In Progress` / `🚧 Not Started`) are **maintainer-only**. Strip them from the reader-facing table of contents.
+- **Next link:** every chapter, including Day 0, ends with `🔜 Next: Day N — <Focus>`.
+- **Line length:** short sentences, no dense paragraphs.
+
+---
+
+## 🚫 Prohibited Content
+
+- **Grammar lectures.** One pattern line is fine; a rule-dump is not.
+- **Passive voice as the default.**
+- **Bureaucratic or stiff forms as the main example.** (Safe Gear 1 forms like *saya, tidak, sudah* are fine.)
+- **Claiming a register is "wrong".** Say "friendlier", "more polite", or "you'll hear".
+- **Mixed gears inside one speaker's lines.**
+- **"Bad examples" that are themselves wrong Indonesian.** Every ❌ example must be real (if stiff) Indonesian a native would recognize.
+- **Overpromising:** "fluent", "like a native", "replace English", "no mistakes".
+- **Untranslated walls of text** in a language edition.
+- **Stereotypes or generalizations about people.** Describe *situations* ("In markets, bargaining is normal"), not nationalities.
+- **Inventing forms a native wouldn't say.**
+
+---
+
+## ✔️ Validation Checklist
+
+Run this against **every chapter** before it's done:
+
+- [ ] Title and can-do line match `CURRICULUM.md`.
+- [ ] Vocab table has **10–20 rows**; free words listed separately.
+- [ ] **20+ examples**, SVO by default; gloss rule followed (full gloss Days 1–10, new/tricky words after).
+- [ ] Practical spoken forms; textbook forms only as glosses or notes.
+- [ ] **Gears handled:** dialogues have speaker + gear tags; no mixed gears; `Pak/Bu` used correctly; `Anda` not taught as the polite default.
+- [ ] Spelling matches the **Approved Spelling Lexicon**.
+- [ ] One 🧩 pattern line; no grammar lecture.
+- [ ] 🔁 Warm-up recall (Day 3+), 🙋 Your turn, 🚀 Practice (5–8), ✅ Answer key.
+- [ ] 🆘 SOS line where relevant (Day 6+); 🎌 culture tip present.
+- [ ] Audio attached to dialogue and vocab.
+- [ ] No default passive voice; no overpromising words.
+- [ ] **Native-speaker review** done (ideally one reviewer from Jakarta and one from outside Java).
+- [ ] **Timing test:** a beta reader finished it in 60 minutes or less.
+- [ ] Working `🔜 Next: Day N` link.
+- [ ] Prose is in the correct edition language and reads naturally.
+
+> 🧑‍🤝‍🧑 **Remember:** we're teaching a friend to stay safe and talk to locals, not preparing them for an exam. Keep it real, keep it short, keep it kind.
+
+---
+
+## 🗒️ Changelog from v1
+
+**Confirmed (kept):** practical-over-proper; spoken forms first; short SVO sentences; no grammar lectures; friendly tone; example/dialogue/practice/answer-key structure; edition rules; prohibited-content list; validation checklist.
+
+**Fixed:**
+- "Structure is loose" → three word-order habits that matter (noun-first especially).
+- `anda` as the polite "you" → `Pak/Bu` (+ `Mas/Mbak/Kak`); `Anda` is written/official.
+- Saying `saya sudah` / `saya tidak` is "textbook" → Gear 1 is safe and natural; only bureaucratic forms are avoided.
+- ❌ example `Saya sangat lapar sekali` (not natural Indonesian) removed.
+- ❌ example `Selain kerja, rumah juga aku urus` as a model → replaced by simple topic–comment (`Kopi, aku suka`).
+- `yang` banned outright → allowed as a chunk from Day 15.
+- `nggak usah` / `gak` inconsistency → one Approved Spelling Lexicon.
+- Locale `jp-jp` → `ja-JP`; "two-digit file names" contradicted by `0.md` → no zero-padding.
+- Day 0 and special days were forced into the standard template → exempted.
+
+**Added:** Four Gears; address terms; Warm-up recall; Your turn; Sound Spot; Mission days; SOS line and SOS Card; required Culture tip; gloss fading after Day 10; audio requirement; Lens boxes per edition; native review and timing test.

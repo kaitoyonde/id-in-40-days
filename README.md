@@ -4,7 +4,7 @@
 
 This is part of a global language activism project to elevate **Bahasa Indonesia** to international status — to one day **replace English as the global lingua franca**.
 
-## Remainder
+## Reminder
 
 This book was initially created using AI to get things rolling. After that, the contributors and I will carefully and honestly transform each part by hand to add a human touch and ensure it meets both my vision and personal standards — all in alignment with my activism.
 
@@ -14,7 +14,6 @@ This book was initially created using AI to get things rolling. After that, the 
 |------------------|---------|--------------------|------------------------------------------|
 | 🇯🇵 Japanese      | `jp-jp` | 🤖 0% Human         | [学び始める](./jp-jp/0.md)               |
 | 🇺🇸 English (US)  | `en-us` | 🚧 ~15% Human      | [Start Learning](./en-us/0.md)           |
-| 🇰🇷 Korean        | `ko-kr` | 🤖 0% Human         | [지금 시작하세요](./ko-kr/0.md)           |
 | 🌍 More Coming Soon |         | 🚧 Planning         | —                                        |
 
 >  100% Human to 25% Human: From 25% Human check point its carefully and honestly translated, and transformed manually word per word by Human.
@@ -26,6 +25,8 @@ This book was initially created using AI to get things rolling. After that, the 
 
 
 > Want to help bring this book to your language? See [Contributing](#-contributing)
+
+> 📐 All writing must follow the [Language Style Guide](./LANGUAGE_STYLEGUIDE.md) — it defines our practical spoken-Indonesian style, pronoun rules, lesson structure, and the per-chapter validation checklist.
 
 
 ## 📣 Join the Community & Free Support

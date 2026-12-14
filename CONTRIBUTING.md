@@ -3,13 +3,16 @@
 Do you speak a language not yet covered?  
 Help us make **Bahasa Indonesia accessible worldwide** by contributing translations, reviews, or cultural improvements.
 
+> 📐 **Read the [Language Style Guide](./LANGUAGE_STYLEGUIDE.md) first.** It is the single source of truth for our practical spoken-Indonesian style, the pronoun ladder, lesson structure, formatting, and the per-chapter validation checklist.
+
 ### 🛠️ How to Contribute
 
 1. **Fork** this repository  
 2. **Duplicate an existing language folder** (e.g. copy `en-us/` → `your-language-code/`)
 3. **Translate** or **revise** the lessons in your language, starting from `0.md` to `40.md`
-4. **Keep it human** – Improve AI-generated drafts with natural, localized expressions
-5. Submit a **Pull Request**
+4. **Keep it human** – Improve AI-generated drafts with natural, localized expressions, written in the **practical spoken style** from the [Language Style Guide](./LANGUAGE_STYLEGUIDE.md)
+5. **Check your work** against the style guide's **Validation Checklist** before submitting
+6. Submit a **Pull Request**
 
 > 📌 Even contributing **just one day** helps the movement!
 
